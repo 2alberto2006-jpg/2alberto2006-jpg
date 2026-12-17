@@ -12,6 +12,6 @@
 <a href="https://www.credly.com/badges/1191b0e8-e9d6-499e-b3d7-0f9d4a4b93cb"><img src="assets/cert-endpoint-security.svg" alt="Endpoint Security, Cisco, septiembre de 2026" width="100%"></a>
 <a href="https://www.credly.com/badges/6cd76cc3-1252-4109-a28f-e07f29215264"><img src="assets/cert-intro-cybersecurity.svg" alt="Introduction to Cybersecurity, Cisco, mayo de 2025" width="100%"></a>
 
-<a href="https://github.com/2alberto2006-jpg/mini-nortelog-k8s"><img src="assets/proyecto-k8s.svg" alt="Proyecto mini-nortelog-k8s: Kubernetes con k3d, 3 nodos, 4 servicios, 7 pruebas" width="100%"></a>
+<a href="https://github.com/2alberto2006-jpg/redteam-lab"><img src="assets/proyecto-redteam.svg" alt="Proyecto redteam-lab: laboratorio de red team en Kali Linux contra una app web vulnerable" width="100%"></a>
 
 <a href="https://www.linkedin.com/in/alberto-mu%C3%B1oz-estrella-945120309/"><img src="assets/footer.svg" alt="Contacto: LinkedIn de Alberto Muñoz Estrella" width="100%"></a>
